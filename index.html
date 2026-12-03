@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuli Ganon | ניהול רשתות חברתיות, קריאייטיב, צילום ועריכה</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #faf6ee;
+      --bg-card: #ffffff;
+      --brand-blue: #b7d5ea;
+      --brand-blue-light: #d7e8f4;
+      --brand-burgundy: #6e0818;
+      --brand-burgundy-hover: #8a0c20;
+      --brand-pink: #f1b5c5;
+      --text-dark: #22070c;
+      --text-muted: #5a4347;
+      --border-soft: #e6ddd0;
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --shadow-editorial: 0 12px 32px rgba(110, 8, 24, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Heebo', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* תפריט ניווט עליון */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 246, 238, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid var(--border-soft);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+    }
+
+    .logo {
+      font-weight: 900;
+      font-size: 1.4rem;
+      letter-spacing: 0.8px;
+      color: var(--brand-burgundy);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-burgundy);
+    }
+
+    /* אזור פתיחה - Hero */
+    .hero {
+      background-color: var(--brand-blue);
+      padding: 84px 0 72px;
+      text-align: center;
+      border-bottom: 3px solid var(--brand-burgundy);
+    }
+
+    .pill-badge {
+      display: inline-block;
+      padding: 7px 20px;
+      border-radius: 999px;
+      background-color: var(--brand-pink);
+      color: var(--brand-burgundy);
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5.5vw, 4rem);
+      font-weight: 900;
+      line-height: 1.12;
+      color: var(--brand-burgundy);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--text-dark);
+      font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+      margin-top: 6px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto 32px;
+      font-size: 1.12rem;
+      color: var(--text-dark);
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--brand-burgundy);
+      color: var(--bg-cream);
+      padding: 14px 32px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 8px 20px rgba(110, 8, 24, 0.22);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brand-burgundy-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-cream);
+      color: var(--brand-burgundy);
+      border: 2px solid var(--brand-burgundy);
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--brand-pink);
+      transform: translateY(-2px);
+    }
+
+    /* כותרות סקשנים */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .section-subtitle {
+      display: inline-block;
+      background-color: var(--brand-pink);
+      color: var(--brand-burgundy);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 5px 16px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+      font-weight: 900;
+      color: var(--brand-burgundy);
+    }
+
+    /* אודות - מסגרת גיאומטרית בהשראת תיק העבודות + 3 תמונות */
+    .about-box {
+      background: var(--bg-card);
+      border: 2px solid var(--brand-burgundy);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.15fr 1.35fr;
+      gap: 38px;
+      align-items: center;
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .about-frame {
+      padding: 12px;
+      background-color: var(--brand-burgundy);
+      border-radius: var(--radius-md);
+    }
+
+    .about-frame-inner {
+      padding: 10px;
+      background-color: var(--brand-blue);
+      border-radius: 10px;
+    }
+
+    .about-images {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 10px;
+      background-color: var(--bg-cream);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .about-images img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .about-images img.main-photo {
+      grid-row: span 2;
+      aspect-ratio: 2 / 3;
+    }
+
+    .about-images img.sub-photo {
+      aspect-ratio: 1 / 1;
+    }
+
+    .about-text h3 {
+      font-size: 1.7rem;
+      font-weight: 900;
+      color: var(--brand-burgundy);
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      font-size: 1.05rem;
+    }
+
+    .about-stats {
+      display: flex;
+      gap: 14px;
+      margin-top: 22px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background-color: var(--brand-blue-light);
+      border: 1.5px solid var(--brand-blue);
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    .stat-pill strong {
+      color: var(--brand-burgundy);
+      font-weight: 900;
+      font-size: 1.12rem;
+      margin-left: 6px;
+    }
+
+    /* שירותים - רקע תכלת פודרה */
+    .services-section {
+      background-color: var(--brand-blue);
+      border-top: 2px solid var(--brand-burgundy);
+      border-bottom: 2px solid var(--brand-burgundy);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: var(--bg-cream);
+      border: 2px solid var(--brand-burgundy);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-editorial);
+      transition: transform 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      color: var(--brand-burgundy);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 18px;
+    }
+
+    .service-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .service-list li {
+      font-size: 0.94rem;
+      padding-right: 20px;
+      position: relative;
+      color: var(--text-dark);
+    }
+
+    .service-list li::before {
+      content: "•";
+      color: var(--brand-burgundy);
+      font-weight: 900;
+      font-size: 1.25rem;
+      position: absolute;
+      right: 0;
+      top: -3px;
+    }
+
+    /* לקוחות נבחרים */
+    .clients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+    }
+
+    .client-chip {
+      background: var(--bg-card);
+      border: 1.5px solid var(--brand-burgundy);
+      border-radius: var(--radius-md);
+      padding: 18px 14px;
+      text-align: center;
+      box-shadow: var(--shadow-editorial);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .client-chip:hover {
+      background-color: var(--brand-blue-light);
+      transform: translateY(-2px);
+    }
+
+    .client-chip .handle {
+      display: block;
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--brand-burgundy);
+      direction: ltr;
+    }
+
+    .client-chip .role {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* תיק עבודות + כפתורי סינון */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      border: 1.5px solid var(--brand-burgundy);
+      color: var(--brand-burgundy);
+      padding: 9px 22px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      background-color: var(--brand-pink);
+    }
+
+    .filter-btn.active {
+      background-color: var(--brand-burgundy);
+      color: var(--bg-cream);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 2px solid var(--brand-burgundy);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-editorial);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-media {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #1a070b;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .project-media video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .project-media:hover video {
+      transform: scale(1.03);
+    }
+
+    .sound-badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background-color: var(--brand-pink);
+      color: var(--brand-burgundy);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .project-media:hover .sound-badge {
+      background-color: var(--brand-burgundy);
+      color: var(--bg-cream);
+    }
+
+    .project-info {
+      padding: 16px 18px;
+      background-color: var(--bg-card);
+    }
+
+    .project-tag {
+      display: inline-block;
+      background-color: var(--brand-blue-light);
+      color: var(--brand-burgundy);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .project-info h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 4px;
+    }
+
+    .project-info p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* חלון קופץ (Lightbox) לצפייה בסרטון עם סאונד */
+    .video-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(34, 7, 12, 0.88);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .video-modal.active {
+      display: flex;
+    }
+
+    .modal-content {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      aspect-ratio: 9 / 16;
+      max-height: 86vh;
+      background: #000;
+      border: 3px solid var(--brand-pink);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-content video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: none;
+      background-color: var(--brand-burgundy);
+      color: var(--bg-cream);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background-color: var(--brand-pink);
+      color: var(--brand-burgundy);
+    }
+
+    /* שאלות ותשובות - FAQ */
+    .faq-list {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1.5px solid var(--brand-burgundy);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: right;
+      background: none;
+      border: none;
+      padding: 18px 22px;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brand-burgundy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-icon {
+      font-size: 1.35rem;
+      color: var(--brand-burgundy);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 22px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 220px;
+      padding-bottom: 18px;
+    }
+
+    /* יצירת קשר - בורדו עמוק עם כפתורי שמנת ותכלת */
+    .contact-box {
+      background-color: var(--brand-burgundy);
+      color: var(--bg-cream);
+      border-radius: var(--radius-lg);
+      padding: 56px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .contact-box h2 {
+      font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+      font-weight: 900;
+      margin-bottom: 12px;
+      color: var(--bg-cream);
+    }
+
+    .contact-box p {
+      max-width: 540px;
+      margin: 0 auto 30px;
+      color: var(--brand-blue-light);
+      font-size: 1.08rem;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .contact-btn {
+      background-color: var(--bg-cream);
+      color: var(--brand-burgundy);
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.96rem;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: var(--brand-pink);
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--brand-burgundy);
+      background-color: var(--brand-blue);
+      border-top: 2px solid var(--brand-burgundy);
+    }
+
+    /* התאמה למסכי מובייל */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .about-box {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- תפריט עליון -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">YULI GANON</a>
+      <ul class="nav-links">
+        <li><a href="#about">אודות</a></li>
+        <li><a href="#services">שירותים</a></li>
+        <li><a href="#clients">לקוחות</a></li>
+        <li><a href="#projects">תיק עבודות</a></li>
+        <li><a href="#faq">שאלות ותשובות</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- אזור פתיחה -->
+  <section class="hero">
+    <div class="container">
+      <span class="pill-badge">Social Media · Creative · Video &amp; Stills</span>
+      <h1>YULI GANON<span>שיווק אותנטי וחסר פילטרים.</span></h1>
+      <p>ניהול רשתות חברתיות, קריאייטיב, צילום ועריכת וידאו וסטילס — תוכן אורגני שמדבר בגובה העיניים ומביא תוצאות.</p>
+      <div class="hero-actions">
+        <a href="https://wa.me/972524505128" target="_blank" class="btn-primary">דברו איתי בוואטסאפ</a>
+        <a href="#projects" class="btn-secondary">לצפייה בתיק העבודות</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- אודות -->
+  <section id="about">
+    <div class="container">
+      <div class="about-box">
+        <div class="about-frame">
+          <div class="about-frame-inner">
+            <div class="about-images">
+              <img src="media/profile1.jpg" alt="יולי גנון - תמונת תדמית" class="main-photo" />
+              <img src="media/profile2.jpg" alt="יולי גנון" class="sub-photo" />
+              <img src="media/profile3.jpg" alt="יולי גנון" class="sub-photo" />
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-subtitle">About Me</span>
+          <h3>אני יולי, בת 24 — יוצרת תוכן ואשת קריאייטיב לעסקים</h3>
+          <p>האהבה הכי גדולה שלי היא צילום ועריכה, וזו הנישה האהובה עליי! מאז ומתמיד אהבתי צילום, וב-4 השנים האחרונות זה הפך להיות החיים שלי והתפתח לעסק פרטי של שיווק אותנטי וחסר פילטרים.</p>
+          <p>אצלי אין שיווק ממוסחר עם מילים מפוצצות — נטו שיווק אורגני ואותנטי שמדבר בגובה העיניים וגורם לאנשים להתחבר באמת למותג שלך.</p>
+          <div class="about-stats">
+            <div class="stat-pill"><strong>2.13M+</strong> חשיפות אורגניות</div>
+            <div class="stat-pill"><strong>4+</strong> שנות ניסיון בסושיאל והפקה</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- שירותים -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">מה אני עושה</span>
+        <h2>השירותים שלי</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>ניהול רשתות חברתיות וקריאייטיב</h3>
+          <p>ניהול וליווי שוטף מקצה לקצה באינסטגרם, טיקטוק ופייסבוק — מהאסטרטגיה ועד העלייה לאוויר.</p>
+          <ul class="service-list">
+            <li>אפיון לקוח ובניית אסטרטגיה שיווקית</li>
+            <li>בניית גאנט תכנים חודשי וכתיבת תסריטים</li>
+            <li>ימי צילום בשטח, עריכה והעלאה שוטפת</li>
+            <li>שמירה על שפה ויזואלית אותנטית ומדויקת</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>צילום ועריכת וידאו (Reels &amp; TikTok)</h3>
+          <p>הפקת סרטונים קצרים, חדים וקצביים שעוצרים גלילה ומתאימים לקידום אורגני וממומן.</p>
+          <ul class="service-list">
+            <li>פיצוח קריאייטיב והוקים חזקים (Hooks)</li>
+            <li>צילום וידאו באיכות גבוהה בשטח</li>
+            <li>עריכה דינמית, צבע, סאונד וכתוביות</li>
+            <li>התאמה מלאה לפורמטים של Reels ו-TikTok</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>צילום סטילס ועיצוב גרפי</h3>
+          <p>מעטפת ויזואלית שלמה שמרימה את הנראות של העסק בכל פלטפורמה.</p>
+          <ul class="service-list">
+            <li>צילומי תדמית לעסקים, מותגים ואנשי מקצוע</li>
+            <li>צילומי קונספט וצילומי אירועים</li>
+            <li>עריכת סטילס מוקפדת</li>
+            <li>עיצוב גרפי וקאברים מותאמים לפיד</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- לקוחות נבחרים -->
+  <section id="clients">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">All My Clients</span>
+        <h2>לקוחות נבחרים</h2>
+      </div>
+      <div class="clients-grid">
+        <div class="client-chip">
+          <span class="handle">@sigalandyou</span>
+          <span class="role">מעל 2.13M חשיפות</span>
+        </div>
+        <div class="client-chip">
+          <span class="handle">@oritsadesalomon</span>
+          <span class="role">עו״ד לענייני משפחה</span>
+        </div>
+        <div class="client-chip">
+          <span class="handle">@ashkelon.social</span>
+          <span class="role">קהילות והורות אשקלון</span>
+        </div>
+        <div class="client-chip">
+          <span class="handle">@aristopiercings</span>
+          <span class="role">Aristo Piercing</span>
+        </div>
+        <div class="client-chip">
+          <span class="handle">@wellnessisrael</span>
+          <span class="role">Wellness Israel</span>
+        </div>
+        <div class="client-chip">
+          <span class="handle">@reshef.__</span>
+          <span class="role">רשף · מוזיקה</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- תיק עבודות עם סינון -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">פרויקטים נבחרים</span>
+        <h2>תיק עבודות</h2>
+      </div>
+
+      <!-- כפתורי סינון -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">הכל</button>
+        <button class="filter-btn" data-filter="social">ניהול סושיאל</button>
+        <button class="filter-btn" data-filter="reels">צילום ועריכת וידאו</button>
+        <button class="filter-btn" data-filter="creative">קריאייטיב וקונספט</button>
+      </div>
+
+      <!-- רשת פרויקטים -->
+      <div class="projects-grid">
+
+        <!-- פרויקט 1 -->
+        <div class="project-card" data-category="social">
+          <div class="project-media">
+            <video src="media/video1.mp4" autoplay loop muted playsinline></video>
+            <span class="sound-badge">🔊 לחצו לסאונד</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">ניהול סושיאל</span>
+            <h3>פרויקט 01</h3>
+            <p>אסטרטגיה, צילום ועריכת תוכן אורגני בגובה העיניים.</p>
+          </div>
+        </div>
+
+        <!-- פרויקט 2 -->
+        <div class="project-card" data-category="reels">
+          <div class="project-media">
+            <video src="media/video2.mp4" autoplay loop muted playsinline></video>
+            <span class="sound-badge">🔊 לחצו לסאונד</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">צילום ועריכת וידאו</span>
+            <h3>פרויקט 02</h3>
+            <p>צילום בשטח ועריכה קצבית ל-Reels ו-TikTok.</p>
+          </div>
+        </div>
+
+        <!-- פרויקט 3 -->
+        <div class="project-card" data-category="creative">
+          <div class="project-media">
+            <video src="media/video3.mp4" autoplay loop muted playsinline></video>
+            <span class="sound-badge">🔊 לחצו לסאונד</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">קריאייטיב וקונספט</span>
+            <h3>פרויקט 03</h3>
+            <p>פיצוח קריאייטיב והפקת סרטון ממוקד המרה.</p>
+          </div>
+        </div>
+
+        <!-- פרויקט 4 -->
+        <div class="project-card" data-category="social">
+          <div class="project-media">
+            <video src="media/video4.mp4" autoplay loop muted playsinline></video>
+            <span class="sound-badge">🔊 לחצו לסאונד</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">ניהול סושיאל</span>
+            <h3>פרויקט 04</h3>
+            <p>ניהול עמוד שוטף, כתיבת תסריטים ויום צילום.</p>
+          </div>
+        </div>
+
+        <!-- פרויקט 5 -->
+        <div class="project-card" data-category="reels">
+          <div class="project-media">
+            <video src="media/video5.mp4" autoplay loop muted playsinline></video>
+            <span class="sound-badge">🔊 לחצו לסאונד</span>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">צילום ועריכת וידאו</span>
+            <h3>פרויקט 05</h3>
+            <p>בימוי, צילום ועריכת וידאו מותאמת למובייל.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- חלון קופץ לצפייה בסרטון עם סאונד -->
+  <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="סגירה">×</button>
+      <video id="modalVideo" controls playsinline></video>
+    </div>
+  </div>
+
+  <!-- שאלות ותשובות -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">כל מה שחשוב לדעת</span>
+        <h2>שאלות ותשובות</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>איך מתחילים לעבוד יחד?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            מתחילים בשיחת היכרות קצרה להבנת העסק והמטרות שלכם. החודש הראשון מוקדש לאפיון מעמיק, בניית אסטרטגיה שיווקית וגאנט תכנים מסודר מראש.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>האם את מגיעה לצלם בעסק שלנו?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            ברור! ימי הצילום מתקיימים אצלכם בעסק או בלוקיישן שנבחר יחד, עם תסריטים ורשימת צילומים מוכנה מראש כדי להפיק מקסימום תוכן איכותי.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>מה כולל ניהול סושיאל חודשי?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            החבילה מותאמת אישית לעסק וכוללת אסטרטגיה וגאנט תכנים, ימי צילום, עריכת רילסים, עיצוב גרפי, כתיבת קופי והעלאה שוטפת לפלטפורמות.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- יצירת קשר -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Talk to me</h2>
+        <p>שלחו לי הודעה ונדבר על איך לייצר לעסק שלכם נוכחות אותנטית שאי אפשר להתעלם ממנה.</p>
+        <div class="contact-links">
+          <a href="https://wa.me/972524505128" target="_blank" class="contact-btn">WhatsApp · 052-4505128</a>
+          <a href="https://www.instagram.com/yuliganon___/" target="_blank" class="contact-btn">Instagram · @yuliganon___</a>
+          <a href="https://www.tiktok.com/@yuliganon___" target="_blank" class="contact-btn">TikTok · @yuliganon___</a>
+          <a href="mailto:ganonyuli@gmail.com" class="contact-btn">ganonyuli@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Yuli Ganon · כל הזכויות שמורות</p>
+  </footer>
+
+  <!-- JavaScript לסינון פרויקטים, חלון סרטון עם סאונד ופתיחת FAQ -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const selectedCategory = button.getAttribute('data-filter');
+
+        projectCards.forEach(card => {
+          const cardCategory = card.getAttribute('data-category');
+          if (selectedCategory === 'all' || selectedCategory === cardCategory) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    const videoModal = document.getElementById('videoModal');
+    const modalVideo = document.getElementById('modalVideo');
+    const modalClose = document.getElementById('modalClose');
+    const mediaContainers = document.querySelectorAll('.project-media');
+
+    mediaContainers.forEach(container => {
+      container.addEventListener('click', () => {
+        const previewVideo = container.querySelector('video');
+        if (!previewVideo) return;
+
+        const videoSrc = previewVideo.getAttribute('src');
+        modalVideo.src = videoSrc;
+        modalVideo.muted = false;
+        videoModal.classList.add('active');
+        modalVideo.play();
+      });
+    });
+
+    function closeVideoModal() {
+      videoModal.classList.remove('active');
+      modalVideo.pause();
+      modalVideo.removeAttribute('src');
+      modalVideo.load();
+    }
+
+    modalClose.addEventListener('click', closeVideoModal);
+
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) {
+        closeVideoModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && videoModal.classList.contains('active')) {
+        closeVideoModal();
+      }
+    });
+
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      const questionBtn = item.querySelector('.faq-question');
+      questionBtn.addEventListener('click', () => {
+        item.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
